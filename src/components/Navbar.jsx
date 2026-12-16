@@ -1,6 +1,9 @@
-import { Container, Nav, Navbar as BootstrapNavbar } from 'react-bootstrap';
+import { Container, Nav, Navbar as BootstrapNavbar} from 'react-bootstrap';
+import { useCart } from '../context/CartContext';
 
-function Navbar({ onCartClick, cartCount }) {
+function Navbar({ onCartClick }) {
+    const { cartCount } = useCart();
+
     return (
         <BootstrapNavbar bg="dark" variant="dark">
             <Container fluid>

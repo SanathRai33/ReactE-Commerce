@@ -1,8 +1,11 @@
 import { createPortal } from 'react-dom';
 import { Button } from 'react-bootstrap';
 import CartItem from './CartItem';
+import { useCart } from '../context/CartContext';
 
-function Cart({ cartItems, onRemove, onClose }) {
+function Cart({ onClose }) {
+    const { cartItems, removeItem } = useCart();
+
     const totalAmount = cartItems.reduce(
         (total, item) => total + item.price * item.quantity,
         0
@@ -34,7 +37,7 @@ function Cart({ cartItems, onRemove, onClose }) {
                             <CartItem
                                 key={item.title}
                                 item={item}
-                                onRemove={onRemove}
+                                onRemove={removeItem}
                             />
                         ))
                     )}
@@ -52,7 +55,7 @@ function Cart({ cartItems, onRemove, onClose }) {
                 </div>
             </div>
         </div>,
-        document.getElementById('cart-modal-backdrop')
+        document.body
     );
 }
 
