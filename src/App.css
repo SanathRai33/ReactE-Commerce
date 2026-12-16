@@ -298,31 +298,6 @@ body {
   margin-top: 25px;
 }
 
-/* Mobile responsive */
-
-@media (max-width: 480px) {
-  .cart-modal {
-    width: 100%;
-    padding: 35px 15px;
-  }
-
-  .cart-table-heading,
-  .cart-item {
-    grid-template-columns: 1.3fr 0.6fr 1.1fr;
-    gap: 5px;
-    font-size: 13px;
-  }
-
-  .cart-item-image {
-    width: 45px;
-    height: 45px;
-  }
-
-  .cart-item-actions {
-    gap: 4px;
-  }
-}
-
 /* About Section */
 
 .about-section {
@@ -357,4 +332,157 @@ body {
   color: white !important;
   font-weight: bold;
   text-decoration: underline white 1px;
+}
+
+/* Home Hero Section */
+
+.home-header {
+  min-height: 395px;
+  padding: 20px 0 45px;
+}
+
+.home-header h1 {
+  font-size: 100px;
+  margin-bottom: 45px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.latest-album-btn {
+  color: white;
+  font-size: 23px;
+  padding: 12px 30px;
+  border-radius: 0;
+  border-color: #56ccf2;
+}
+
+.latest-album-btn:hover {
+  color: white;
+  background-color: #56ccf2;
+}
+
+.play-btn {
+  width: 80px;
+  height: 80px;
+  border: 2px solid #56ccf2;
+  border-radius: 50%;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.play-btn span {
+  width: 0;
+  height: 0;
+  border-top: 12px solid transparent;
+  border-bottom: 12px solid transparent;
+  border-left: 22px solid #56ccf2;
+  margin-left: 5px;
+}
+
+/* Tours Section */
+
+.tours-section {
+  padding: 40px 0 60px;
+}
+
+.tour-list {
+  max-width: 900px;
+  margin: 30px auto 0;
+}
+
+.tour-row {
+  display: grid;
+  grid-template-columns: 0.7fr 1.3fr 2fr 1fr;
+  align-items: center;
+  gap: 15px;
+  padding: 10px;
+  border-bottom: 1px solid #333;
+  color: #777;
+  font-size: 16px;
+}
+
+.tour-date {
+  color: #212529;
+}
+
+.ticket-btn {
+  background-color: #56ccf2;
+  color: white;
+  border: none;
+  font-weight: bold;
+  font-size: 14px;
+  padding: 9px 15px;
+}
+
+.ticket-btn:hover {
+  background-color: #2d9cdb;
+  color: white;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .home-header h1 {
+    font-size: 55px;
+  }
+
+  .tour-row {
+    grid-template-columns: 0.7fr 1.2fr 1.5fr;
+    gap: 8px;
+    font-size: 12px;
+  }
+
+  .ticket-btn {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 480px) {
+  .cart-modal {
+    width: 100%;
+    padding: 35px 15px;
+  }
+
+  .cart-table-heading,
+  .cart-item {
+    grid-template-columns: 1.3fr 0.6fr 1.1fr;
+    gap: 5px;
+    font-size: 13px;
+  }
+
+  .cart-item-image {
+    width: 45px;
+    height: 45px;
+  }
+
+  .cart-item-actions {
+    gap: 4px;
+  }
+
+  .home-header {
+    min-height: 330px;
+  }
+
+  .home-header h1 {
+    font-size: 42px;
+  }
+
+  .tour-row {
+    grid-template-columns: 0.7fr 1fr;
+  }
+
+  .tour-venue {
+    grid-column: 1 / -1;
+  }
+
+  .ticket-btn {
+    grid-column: 1 / -1;
+  }
 }
