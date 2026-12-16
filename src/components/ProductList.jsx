@@ -5,7 +5,7 @@ import productsArr from '../data/products';
 function ProductList() {
     return (
         <section className="products-section" id="store">
-            <Container>
+            <Container fluid>
                 <h2 className="section-title">MUSIC</h2>
 
                 <Row className="g-4">

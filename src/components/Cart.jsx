@@ -55,7 +55,7 @@ function Cart({ onClose }) {
                 </div>
             </div>
         </div>,
-        document.body
+        document.getElementById('cart-modal-backdrop')
     );
 }
 

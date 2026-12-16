@@ -11,6 +11,13 @@
   padding: 0;
 }
 
+html,
+body {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
 body {
   font-family: 'Times New Roman', Times, serif;
   background-color: white;
@@ -19,6 +26,7 @@ body {
 /* Navbar */
 
 .store-navbar {
+  background-color: #000;
   min-height: 50px;
 }
 
@@ -61,6 +69,7 @@ body {
   font-size: 30px;
   font-weight: bold;
   margin-bottom: 40px;
+  color: #212529;
 }
 
 .product-card {
