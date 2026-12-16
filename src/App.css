@@ -1,0 +1,159 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Times New Roman', Times, serif;
+  background-color: white;
+}
+
+/* Navbar */
+
+.store-navbar {
+  min-height: 50px;
+}
+
+.store-navbar .nav-link {
+  color: white !important;
+  margin: 0 30px;
+  font-size: 18px;
+}
+
+.cart-btn {
+  background: transparent;
+  color: white;
+  border: 2px solid #56ccf2;
+  border-radius: 8px;
+  padding: 5px 15px;
+}
+
+/* Header */
+
+.store-header {
+  background: gray;
+  color: white;
+  text-align: center;
+  padding: 20px 0 50px;
+}
+
+.store-header h1 {
+  font-size: 80px;
+  font-weight: bold;
+}
+
+/* Products */
+
+.products-section {
+  padding: 40px 0 60px;
+}
+
+.section-title {
+  text-align: center;
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.product-card {
+  max-width: 450px;
+  margin: auto;
+}
+
+.product-title {
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  margin-bottom: 30px;
+}
+
+.product-image {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  margin: auto;
+}
+
+.product-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 30px;
+  padding: 0 10px;
+  font-size: 18px;
+}
+
+.add-btn {
+  color: white;
+  font-weight: bold;
+  border-radius: 3px;
+  border: none;
+  background-color: #56ccf2;
+}
+
+.add-btn:hover {
+  background-color: #2d9cdb;
+}
+
+/* Footer */
+
+.store-footer {
+  background-color: #56ccf2;
+  color: white;
+  padding: 25px 0;
+}
+
+.store-footer h1 {
+  font-size: 45px;
+  font-weight: bold;
+}
+
+.social-icons {
+  display: flex;
+  gap: 35px;
+}
+
+.social-icons svg {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+/* Responsive */
+
+@media (max-width: 576px) {
+  .store-navbar .nav-link {
+    margin: 0 8px;
+    font-size: 14px;
+  }
+
+  .store-header h1 {
+    font-size: 45px;
+  }
+
+  .product-image {
+    width: 230px;
+    height: 230px;
+  }
+
+  .product-footer {
+    padding: 0 15px;
+  }
+
+  .store-footer h1 {
+    font-size: 25px;
+  }
+
+  .social-icons {
+    gap: 12px;
+  }
+}
