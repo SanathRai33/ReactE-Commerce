@@ -1,15 +1,14 @@
-import { useState } from 'react';
-import { Routes, Route } from 'react-router-dom';
 
+import { useState } from 'react';
+import { Switch, Route } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Header from './components/Header';
 import ProductList from './components/ProductList';
 import Footer from './components/Footer';
 import Cart from './components/Cart';
-
 import Home from './pages/Home';
 import About from './pages/About';
-
+import ContactUs from './pages/ContactUs';
 import './App.css';
 
 function App() {
@@ -22,37 +21,27 @@ function App() {
     <>
       <Navbar onCartClick={handleCartOpen} />
 
-      <Routes>
-        <Route
-          path="/"
-          element={
-            <>
-              <Header isHome />
-              <Home />
-            </>
-          }
-        />
+      <Switch>
+        <Route path="/" exact>
+          <Header isHome />
+          <Home />
+        </Route>
 
-        <Route
-          path="/store"
-          element={
-            <>
-              <Header />
-              <ProductList />
-            </>
-          }
-        />
+        <Route path="/store">
+          <Header />
+          <ProductList />
+        </Route>
 
-        <Route
-          path="/about.html"
-          element={
-            <>
-              <Header />
-              <About />
-            </>
-          }
-        />
-      </Routes>
+        <Route path="/about.html">
+          <Header />
+          <About />
+        </Route>
+
+        <Route path="/contact-us">
+          <Header />
+          <ContactUs />
+        </Route>
+      </Switch>
 
       <Footer />
 
