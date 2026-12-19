@@ -75,6 +75,8 @@ body {
 .product-card {
   max-width: 450px;
   margin: auto;
+  box-shadow: black;
+  background-color: rebeccapurple;
 }
 
 .product-title {

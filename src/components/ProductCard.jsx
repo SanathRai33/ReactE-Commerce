@@ -1,28 +1,37 @@
+import { Link } from 'react-router-dom';
 import { Card, Button } from 'react-bootstrap';
 import { useCart } from '../context/CartContext';
 
-function ProductCard({ title, price, imageUrl }) {
+function ProductCard({ product }) {
     const { addItem } = useCart();
-
-    const product = { title, price, imageUrl };
 
     return (
         <Card className="product-card border-0">
             <Card.Body>
-                <Card.Title className="product-title">
-                    {title}
-                </Card.Title>
+                <Link
+                    to={`/product/${product.id}`}
+                    className="text-decoration-none text-dark"
+                >
+                    <Card.Title className="product-title">
+                        {product.title}
+                    </Card.Title>
 
-                <Card.Img
-                    variant="top"
-                    src={imageUrl}
-                    alt={title}
-                    className="product-image"
-                />
+                    <Card.Img
+                        variant="top"
+                        src={product.images[0]}
+                        alt={product.title}
+                        className="product-image"
+                    />
+                </Link>
 
                 <div className="product-footer">
-                    <span>${price}</span>
-                    <Button variant="info" className="add-btn" onClick={() => addItem(product)}>
+                    <span>${product.price}</span>
+
+                    <Button
+                        variant="info"
+                        className="add-btn"
+                        onClick={() => addItem(product)}
+                    >
                         ADD TO CART
                     </Button>
                 </div>

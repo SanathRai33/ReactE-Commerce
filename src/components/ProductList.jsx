@@ -10,12 +10,8 @@ function ProductList() {
 
                 <Row className="g-4">
                     {productsArr.map((product) => (
-                        <Col key={product.title} xs={12} md={6}>
-                            <ProductCard
-                                title={product.title}
-                                price={product.price}
-                                imageUrl={product.imageUrl}
-                            />
+                        <Col key={product.id} xs={12} md={6}>
+                            <ProductCard product={product} />
                         </Col>
                     ))}
                 </Row>

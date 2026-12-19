@@ -9,6 +9,7 @@ import Cart from './components/Cart';
 import Home from './pages/Home';
 import About from './pages/About';
 import ContactUs from './pages/ContactUs';
+import ProductDetails from './pages/ProductDetails';
 import './App.css';
 
 function App() {
@@ -27,10 +28,13 @@ function App() {
           <Home />
         </Route>
 
-        <Route path="/store">
+        <Route exact path="/store">
           <Header />
           <ProductList />
         </Route>
+
+
+        <Route exact path="/product/:productId" component={ProductDetails} />
 
         <Route path="/about.html">
           <Header />
